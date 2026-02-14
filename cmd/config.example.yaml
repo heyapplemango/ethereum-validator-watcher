@@ -1,0 +1,15 @@
+listenOn: "8081"
+network: mainnet
+beaconnodeEndpoint: http://121.134.209.207:5052
+beaconchainEndpoint: https://beaconcha.in
+keys:
+  cluster:
+    owner: sj
+    repo: ethereum-charts
+    paths:
+      - values/lido-mainnet
+  keystore:
+    owner: sj
+    repo: ethereum-watcher-keystore
+    paths:
+      - mainnet

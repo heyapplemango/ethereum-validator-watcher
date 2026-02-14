@@ -1,0 +1,4 @@
+cmd/.env
+
+.idea
+cmd/config.yaml
